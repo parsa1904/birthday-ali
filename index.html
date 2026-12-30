@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پرونده محرمانه علی BRG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== صفحه شروع / ترمینال ===== -->
+  <div id="terminal-screen" class="screen active">
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="terminal-title">root@parsa-hack:~</span>
+      </div>
+      <div class="terminal-body">
+        <div id="terminal-output"></div>
+        <div id="terminal-start-box">
+          <p class="terminal-welcome">سیستم رمزگذاری شده است. برای شروع فرآیند کلیک کنید.</p>
+          <button id="start-hack-btn" class="hack-btn">▶ اجرای دستور [ENTER]</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== پرونده روانشناسی ===== -->
+  <div id="casefile-screen" class="screen">
+    <div class="casefile-paper">
+      <div class="case-header">
+        <div class="case-stamp-top">محرمانه</div>
+        <h1>پرونده روانشناسی</h1>
+        <div class="case-code">کد پرونده: PSY-007-BRG</div>
+      </div>
+
+      <div class="case-row">
+        <span class="case-label">نام بیمار:</span>
+        <span class="case-value highlight">علی BRG</span>
+      </div>
+      <div class="case-row">
+        <span class="case-label">رشته تحصیلی:</span>
+        <span class="case-value">روانشناسی (دانشجوی خطرناک!)</span>
+      </div>
+      <div class="case-row">
+        <span class="case-label">سابقه سفر:</span>
+        <span class="case-value">۵ بار سفر مشترک با پارسا</span>
+      </div>
+      <div class="case-row">
+        <span class="case-label">الگوهای رفتاری:</span>
+        <span class="case-value">قلیون، سیگار و مشروب در جمع‌های دوستانه — آمار: ∞</span>
+      </div>
+      <div class="case-row">
+        <span class="case-label">القاب ثبت‌شده:</span>
+        <span class="case-value">علی مفت‌کش / علی همولنفی 😂</span>
+      </div>
+      <div class="case-row">
+        <span class="case-label">علائم بالینی:</span>
+        <span class="case-value">خنده‌های بی‌دلیل، رفاقت شدید، اعتیاد به سفر و خوش‌گذرونی</span>
+      </div>
+      <div class="case-row diagnosis">
+        <span class="case-label">تشخیص نهایی:</span>
+        <span class="case-value error-text">دوستِ صمیمیِ لاعلاج (Acute Bestie Syndrome)</span>
+      </div>
+      <div class="case-row">
+        <span class="case-label">درمان پیشنهادی:</span>
+        <span class="case-value">ادامه‌ی رفاقت تا آخر عمر + جشن تولد امشب</span>
+      </div>
+
+      <div class="case-footer">
+        <div class="stamp">تأیید شد ✓</div>
+        <button id="open-gift-btn" class="gift-btn">🎁 مشاهده پیام تولد</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== صفحه نهایی جشن تولد ===== -->
+  <div id="celebration-screen" class="screen">
+    <div class="celebration-content">
+      <div class="emoji-top">🎂🔥</div>
+      <h1 class="birthday-title">تولدت مبارک علی!</h1>
+      <h2 class="birthday-name">BRG عزیز</h2>
+      <div class="photo-frame" id="photo-frame"></div>
+      <p class="birthday-message" id="birthday-message"></p>
+      <div class="signature">با عشق — رفیق شفیقت، پارسا ❤️</div>
+      <button id="replay-btn" class="replay-btn">از اول ببین 🔄</button>
+    </div>
+    <canvas id="confetti-canvas"></canvas>
+    <audio id="bg-music" loop preload="auto">
+      <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
